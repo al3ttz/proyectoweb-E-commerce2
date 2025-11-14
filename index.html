@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>E-commerce</h1>
+    <nav>
+      <ul>
+        <li><a href="#" data-target="inicio">Inicio</a></li>
+        <li><a href="#" data-target="hombres">Hombres</a></li>
+        <li><a href="#" data-target="mujeres">Mujeres</a></li>
+      </ul>
+    </nav>
+    <div class="carrito">
+      🛒 <span id="contador">0</span>
+    </div>
+  </header>
+
+  <main>
+  
+    <section class="productos" id="hombres">
+      <h2>Hombres</h2>
+      <div class="producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVdlxZr2MQKIcYcBm-pXzNYKI36pIQDk6quQ&s" alt="Camisa hombre">
+        <h3>Camisa Hombre</h3>
+        <p>$25.00</p>
+        <button onclick="agregarAlCarrito('Camisa hombre', 25)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://celadasa.vtexassets.com/arquivos/ids/231919-800-auto?v=638216592840670000&width=800&height=auto&aspect=true" alt="Pantalón hombre">
+        <h3>Pantalón Hombre</h3>
+        <p>$40.00</p>
+        <button onclick="agregarAlCarrito('Pantalón hombre', 40)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <section class="productos" id="mujeres">
+      <h2>Mujeres</h2>
+      <div class="producto">
+        <img src="https://tequierofashion.com/cdn/shop/products/product-image-829131425_1024x1024.jpg?v=1571720313" alt="Camisa mujer">
+        <h3>Camisa Mujer</h3>
+        <p>$25.00</p>
+        <button onclick="agregarAlCarrito('Camisa mujer', 25)">Agregar al carrito</button>
+      </div>
+      <div class="producto">
+        <img src="https://redsport.vtexassets.com/arquivos/ids/1175886-800-auto?v=638446390877170000&width=800&height=auto&aspect=true" alt="Pantalon mujer">
+        <h3>Pantalon Mujer</h3>
+        <p>$40.00</p>
+        <button onclick="agregarAlCarrito('Pantalon mujer', 40)">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <section class="carrito-detalle" id="carrito-detalle">
+      <h2>Tu carrito</h2>
+      <ul id="lista-carrito"></ul>
+      <p id="total">Total: $0</p>
+      <button id="vaciar-carrito">Vaciar carrito</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>E-commerce.</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
